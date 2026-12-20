@@ -1,0 +1,277 @@
+{
+  "workbench.experimental.modernUI": false,
+  "clangd.arguments": [
+    "--function-arg-placeholders=0"
+  ],
+
+  // ---------- General ----------
+  "files.autoSave": "onFocusChange",
+  "explorer.confirmDelete": false,
+  "workbench.editor.enablePreview": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "security.allowedUNCHosts": [
+    "wsl.localhost"
+  ],
+  "git.openRepositoryInParentFolders": "never",
+  "redhat.telemetry.enabled": false,
+  "workbench.settings.applyToAllProfiles": [
+    "editor.stickyScroll.enabled"
+  ],
+  "json.schemaDownload.trustedDomains": {
+    "https://raw.githubusercontent.com": true
+  },
+
+  // ---------- Fonts & Theme ----------
+  "editor.fontFamily": "'JetBrainsMono Nerd Font', 'JetBrains Mono', Consolas, monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 14,
+  "editor.fontWeight": "bold",
+  "terminal.integrated.fontFamily": "'JetBrainsMono Nerd Font'",
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.colorTheme": "Catppuccin Mocha",
+  "catppuccin.accentColor": "mauve",
+  "catppuccin.italicKeywords": false,
+  "catppuccin.italicComments": true,
+  "editor.semanticHighlighting.enabled": true,
+
+  // ---------- clangd Semantic Highlighting ----------
+  "clangd.semanticHighlighting.colors": {
+    "Variable": "#CDD6F4",
+    "Parameter": "#CDD6F4",
+    "Member": "#CDD6F4",
+    "Function": "#CBA6F7",
+    "Type": "#4EC9B0"
+  },
+
+  // ---------- Semantic Tokens ----------
+  "editor.semanticTokenColorCustomizations": {
+    "[Catppuccin Mocha]": {
+      "enabled": true,
+      "rules": {
+        "variable": "#CDD6F4",
+        "parameter": "#CDD6F4",
+        "property": "#CDD6F4",
+        "function": "#CBA6F7",
+        "function.declaration": "#CBA6F7",
+        "function.definition": "#CBA6F7",
+        "type": "#4EC9B0",
+        "struct": "#4EC9B0",
+        "enum": "#4EC9B0",
+        "typeParameter": "#4EC9B0",
+        "enumMember": "#CDD6F4",
+        "macro": "#CDD6F4",
+        "keyword": "#CBA6F7",
+        "string": "#A6E3A1"
+      }
+    }
+  },
+
+  // ---------- TextMate Fallback ----------
+  "editor.tokenColorCustomizations": {
+    "[Catppuccin Mocha]": {
+      "textMateRules": [
+        {
+          "name": "Neutral Variables, Parameters, Members, Enum Constants & Macros",
+          "scope": [
+            "variable",
+            "variable.other.readwrite",
+            "variable.other.local",
+            "variable.other.member",
+            "variable.other.property",
+            "variable.parameter",
+            "meta.member.access",
+            "constant.other.enum",
+            "variable.other.enummember",
+            "variable.other.constant.c",
+            "constant.other.macro",
+            "entity.name.constant.preprocessor",
+            "support.constant"
+          ],
+          "settings": { "foreground": "#CDD6F4" }
+        },
+        {
+          "name": "Mauve Functions & Calls (matches control flow)",
+          "scope": [
+            "entity.name.function",
+            "entity.name.function.c",
+            "meta.function-call",
+            "meta.function-call.c",
+            "support.function"
+          ],
+          "settings": { "foreground": "#CBA6F7" }
+        },
+        {
+          "name": "Blue Primitive & Storage Types",
+          "scope": [
+            "storage.type",
+            "storage.type.built-in",
+            "storage.type.primitive",
+            "storage.modifier",
+            "storage.type.basic"
+          ],
+          "settings": { "foreground": "#569CD6" }
+        },
+        {
+          "name": "Seafoam User-Defined Types",
+          "scope": [
+            "entity.name.type",
+            "entity.name.type.struct",
+            "entity.name.type.class",
+            "entity.name.type.enum",
+            "entity.name.typedef",
+            "support.type"
+          ],
+          "settings": { "foreground": "#4EC9B0" }
+        },
+        {
+          "name": "Mauve Control Flow, Preprocessor & Typedef",
+          "scope": [
+            "keyword.control",
+            "keyword.control.directive",
+            "meta.preprocessor",
+            "punctuation.definition.directive",
+            "keyword.other.typedef",
+            "storage.type.typedef"
+          ],
+          "settings": { "foreground": "#CBA6F7" }
+        },
+        {
+          "name": "Blue Sizeof Operator",
+          "scope": [
+            "keyword.operator.sizeof",
+            "keyword.operator.sizeof.c",
+            "keyword.operator.word"
+          ],
+          "settings": { "foreground": "#569CD6" }
+        },
+        {
+          "name": "Warm Peach Number Literals",
+          "scope": [
+            "constant.numeric",
+            "constant.numeric.integer",
+            "constant.numeric.float",
+            "constant.numeric.hex",
+            "constant.numeric.binary"
+          ],
+          "settings": { "foreground": "#FAB387" }
+        },
+        {
+          "name": "Mocha Default Green Strings",
+          "scope": [
+            "string",
+            "string.quoted",
+            "string.quoted.double",
+            "string.quoted.double.c",
+            "string.quoted.single",
+            "string.quoted.single.c",
+            "punctuation.definition.string",
+            "punctuation.definition.string.begin.c",
+            "punctuation.definition.string.end.c",
+            "constant.character.escape",
+            "constant.character.escape.c",
+            "constant.other.placeholder.c"
+          ],
+          "settings": { "foreground": "#A6E3A1" }
+        },
+        {
+          "name": "Include Header Path (Mauve, matches directive)",
+          "scope": [
+            "meta.preprocessor.include string",
+            "meta.preprocessor.include string.quoted.other.lt-gt.include",
+            "meta.preprocessor.include string.quoted.double.include",
+            "meta.preprocessor.include punctuation.definition.string.begin.c",
+            "meta.preprocessor.include punctuation.definition.string.end.c"
+          ],
+          "settings": { "foreground": "#CBA6F7" }
+        }
+      ]
+    }
+  },
+
+  // ---------- Catppuccin Dark Background Overrides ----------
+  "catppuccin.workbenchMode": "minimal",
+  "catppuccin.colorOverrides": {
+    "mocha": {
+      "base": "#0a0a0c",
+      "mantle": "#060608",
+      "crust": "#030304"
+    }
+  },
+
+  // ---------- Layout & Clean UI (Terminal / TUI vibe) ----------
+  "workbench.activityBar.location": "top",
+  "editor.guides.indentation": false,
+  "editor.guides.bracketPairsHorizontal": false,
+  "workbench.statusBar.visible": false,
+  "workbench.startupEditor": "none",
+  "window.titleBarStyle": "custom",
+  "window.menuBarVisibility": "compact",
+  "window.commandCenter": false,
+  "workbench.layoutControl.enabled": false,
+  "breadcrumbs.enabled": false,
+  "editor.minimap.enabled": false,
+  "terminal.integrated.initialHint": false,
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.cursorBlinking": false,
+
+  // ---------- Editor Behavior ----------
+  "editor.cursorStyle": "line",
+  "editor.cursorBlinking": "solid",
+  "editor.renderWhitespace": "selection",
+  "editor.acceptSuggestionOnEnter": "smart",
+  "editor.inlineSuggest.enabled": true,
+  "editor.stickyScroll.enabled": false,
+  "editor.folding": false,
+  "editor.glyphMargin": false,
+  "editor.overviewRulerBorder": false,
+  "editor.hideCursorInOverviewRuler": true,
+  "editor.scrollbar.vertical": "hidden",
+  "editor.scrollbar.horizontal": "hidden",
+  "editor.guides.bracketPairs": false,
+  "editor.inlayHints.enabled": "offUnlessPressed",
+  "editor.bracketPairColorization.enabled": false,
+  "editor.links": false,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  "editor.tabSize": 4,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "workbench.colorCustomizations": {
+    "editorUnnecessaryCode.opacity": "#000000FF",
+    "editorWarning.foreground": "#00000000",
+    "editorInfo.foreground": "#00000000",
+    "editorHint.foreground": "#00000000"
+  },
+
+  // ---------- AI Features Off ----------
+  "chat.disableAIFeatures": true,
+  "chat.agent.enabled": false,
+
+  // ---------- C / C++ : clangd ----------
+  // MS C/C++ extension stays installed only for debugging (gdb from w64devkit).
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "clangd.path": "c:\\Users\\Admin\\AppData\\Roaming\\Code\\User\\globalStorage\\llvm-vs-code-extensions.vscode-clangd\\install\\23.1.0\\clangd_23.1.0\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--clang-tidy",
+    "--header-insertion=iwyu",
+    "--completion-style=detailed",
+    "--query-driver=F:/w64devkit/bin/*"
+  ],
+  "[cpp]": {
+    "editor.quickSuggestions": {
+      "other": "on",
+      "comments": "on",
+      "strings": "on"
+    }
+  },
+
+  // ---------- Build Tools / Other Languages ----------
+  "cmake.showConfigureWithDebuggerNotification": false,
+  "makefile.configureOnOpen": true,
+  "python.analysis.typeCheckingMode": "standard",
+  "[makefile]": {
+    "editor.insertSpaces": false
+  }
+}
